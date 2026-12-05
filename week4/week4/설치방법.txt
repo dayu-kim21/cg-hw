@@ -1,0 +1,8 @@
+week4 폴더 구성 방법
+
+1. 강의 페이지의 시작 코드 ZIP(week04-inspection-starter.zip)을 저장소의 week4/baseline 에 풉니다. (원본 그대로 보존)
+2. 같은 ZIP을 week4/improved 에도 풉니다.
+3. 이 폴더의 improved/index.html 과 improved/d04-inspection-student.js 두 파일로 week4/improved 의 같은 이름 파일을 덮어씁니다.
+4. week4.md 와 images/ 를 week4 에 넣고, week4.md 의 <username> 을 본인 GitHub 아이디로 바꿉니다.
+5. week4.md 의 ⚠️ 표시된 측정 표(1-1, 6)는 본인이 직접 두 버전을 사용해 보고 채웁니다.
+6. 이 파일(설치방법.txt)은 저장소에 올리지 않아도 됩니다.
